@@ -1,6 +1,6 @@
 # Table of Contents
 1. [INTRODUCTION](#INTRODUCTION)
-2. [One 2 Many](#One-2-Many)
+2. [Sample Request Formats](#Sample-Request-Formats)
 
 # INTRODUCTION
 ##	Purpose of the Document
@@ -330,7 +330,7 @@ For GET Method:
 }      
 
 ```
- 
+
 
 
 ![reports](https://github.com/saiprasad7437/SMS/blob/main/Screenshot%20(59).png)
